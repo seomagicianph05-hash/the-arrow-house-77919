@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seomagicianph05-hash.github.io/the-arrow-house-77919/sitemap.xml
+Sitemap: https://the-arrow-house-77919.pages.dev/sitemap.xml
